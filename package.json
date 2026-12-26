@@ -20,7 +20,7 @@
     "sanity:dev": "sanity dev",
     "sanity:build": "sanity build",
     "sanity:deploy": "sanity deploy",
-    "sanity:extract": "sanity schema extract --path ./app/sanity/schema.json",
+    "sanity:extract": "SANITY_SCHEMA_ONLY=1 VITE_SANITY_PROJECT_ID=schema-only VITE_SANITY_DATASET=production sanity schema extract --path ./app/sanity/schema.json",
     "sanity:typegen": "sanity typegen generate",
     "sanity:types": "pnpm sanity:extract && pnpm sanity:typegen",
     "format": "biome format --write .",

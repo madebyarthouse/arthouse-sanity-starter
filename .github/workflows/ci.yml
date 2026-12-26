@@ -12,6 +12,7 @@ jobs:
   ci:
     name: CI
     runs-on: blacksmith-4vcpu-ubuntu-2204
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: pnpm/action-setup@v4
