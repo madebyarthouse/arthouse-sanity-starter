@@ -5,6 +5,7 @@ import { presentationTool } from 'sanity/presentation';
 import { schemaTypes } from './app/sanity/schema/index';
 import { structure } from './app/sanity/structure';
 import { projectId, dataset, apiVersion } from './app/sanity/project-details';
+import { schemaOnlyAuth } from './app/sanity/schema-only-auth';
 import { locations, mainDocuments } from './app/sanity/presentation/resolve';
 import { StudioLogo, studioTheme } from './app/sanity/studio/branding';
 
@@ -34,6 +35,7 @@ export default defineConfig({
   projectId: projectId!,
   dataset: dataset!,
   apiVersion,
+  auth: schemaOnlyAuth,
   name: 'default',
   title: 'Sanity Starter',
   icon: StudioLogo,
